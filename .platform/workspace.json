@@ -3,7 +3,7 @@
   "projects": [
     {
       "id": "codeassist",
-      "name": "codeassist",
+      "name": "CODERX",
       "root": "",
       "buildSystem": "native",
       "settings": {},

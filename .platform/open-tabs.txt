@@ -1,0 +1,13 @@
+#v2
+9
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/app/ide-android/build.gradle.kts	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/services/agent-api/src/main/kotlin/dev/ide/agent/Agent.kt	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/app/ide-android/src/debug/AndroidManifest.xml	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/app/ide-android/src/main/AndroidManifest.xml	11527	246	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/app/ide-android/src/main/kotlin/dev/ide/android/AndroidAdHost.kt	1754	58	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/app/ide-android/src/main/kotlin/dev/ide/android/AdConsentManager.kt	515	12	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/android/android-support/src/main/resources/samples/game2048/app/src/main/kotlin/com/example/game2048/MainActivity.kt	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/app/ide-android/src/main/kotlin/dev/ide/android/MainActivity.kt	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/app/ide-android/src/main/kotlin/dev/ide/android/AndroidHostUi.kt	1454	14	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/app/ide-android/src/main/res/values/strings.xml	85	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/MINISTUDIO/plugins/plugin-ui-api/src/commonMain/kotlin/dev/ide/plugin/ui/UiContext.kt	231	0	text

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "required": [
+    {
+      "id": "android-support",
+      "name": "Android Support"
+    },
+    {
+      "id": "java-support",
+      "name": "Java Support"
+    },
+    {
+      "id": "kotlin-support",
+      "name": "Kotlin Support"
+    }
+  ]
+}
